@@ -97,7 +97,7 @@ export default function Hero() {
             <FadeUp delay={0} className="shrink-0 pt-2">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/avatar.jpg`}
+                src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/avatar.PNG`}
                 alt="Shilpa Lingadal"
                 width={224}
                 height={224}
